@@ -1,0 +1,7 @@
+base_url = 'https://qa-desk.stand.praktikum-services.ru/api'
+register_url = '/signup'
+login_url = '/signin'
+create_ad_url = '/create-listing'
+update_ad_url = '/update-offer/'
+download_img_url = 'https://qa-foodgram.s3.yandex.net/'
+delete_ad_url = '/listings/'
